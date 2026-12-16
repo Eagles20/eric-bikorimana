@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eagles20.github.io/eric-bikorimana/sitemap.xml
